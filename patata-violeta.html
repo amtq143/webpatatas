@@ -1,0 +1,36 @@
+<! DOCTYPE HTML>
+<HTML lang=“es”>
+<HEAD> 
+<TITLE> Título del documento </TITLE> 
+<META HTTP-EQUIV="Refresh" CONTENT="10"> 
+</HEAD>
+<BODY> 
+ <table width=90%>
+       <TR>
+                <TD width=40% align="center"><IMG SRC=https://delahuertacasa.com/wp-content/uploads/2022/01/patata-violeta-product-600x397.jpg WIDTH=70% </img src></TD>
+               
+           
+           <td><TD width=40% align="left"> <font size=5> La patata violeta es una variedad de patata que se caracteriza por su piel y pulpa de color morado intenso. También se le conoce como vitelotte, Négresse, o patata azul. Su origen se sitúa en América del Sur, especialmente en Perú y la zona andina, aunque ha ganado popularidad en Europa y otras partes del mundo. </font></td>
+     </TR>
+    <br>
+     
+     <TD width=40% align="center"> <a href="index.html">regreso</a> </TD><br> </table>
+    <a href="video.html">Video</a>
+    
+<FORM ACTION="" NAME="ejemplo" onsubmit="leer(); return true">
+      <input type="text" size=4 value="0" name="numero1">
+      <input type="text" size=4 value="0" name="numero2">
+    <input type="submit" value="sumar dos numeros">
+    <script>
+        function leer()
+        {
+          sumar(ejemplo.numero1.value, ejemplo.numero2.value)  
+        }
+        function sumar (a1, a2)
+        {var sum=Number(a1)+Number(a2)
+            alert(sum);
+        }
+    </script>
+    
+</BODY> 
+</HTML>
